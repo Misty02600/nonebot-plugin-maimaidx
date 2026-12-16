@@ -12,13 +12,19 @@
 
 ## 重要更新
 
+**2026-12-16**
+
+1. 更新适配 `舞萌DX 2027`
+2. 新增牌子 `丸`、`廻` 图片，更新 `牌子条件` 图片
+   - [cloudreve](https://cloud.yuzuchan.moe/f/XpTg/Resource%203.1.8%20UPDATE.7z)
+   - [openlist](https://share.yuzuchan.moe/d/downloads/Resource%203.1.8%20UPDATE.7z?sign=3hyc2qz5SRt4W8uRGeXL9BN3u6-bb8z3cr6fGc4RI0o=:0)
+
 **2026-11-02**
 
 1. 新版本已完全废弃水鱼开发者Token，请前往水鱼 [开发者控制台](https://auth.diving-fish.com/console) 申请新应用，使用OAuth认证，未配置或者未授权仅可使用 `b50` 指令
 2. 修改了水鱼查分器的请求方式，移除废弃API端点
 3. 修复使用水鱼查分器查询b50无法显示 `镜` 牌的问题，牌子可自行修改 `plate_version` 文件夹内的所有 `镜` 牌为繁体字的 `鏡`。以下压缩包包含新的曲目 `魔法仕掛けのファンタジア` 曲绘，新的 `鏡` 牌和 `廻` 牌文件
    - [cloudreve](https://cloud.yuzuchan.moe/f/x3f3/Resource%203.1.5%20UPDATE.7z)
-   - [onedrive](https://yuzuai-my.sharepoint.com/:u:/g/personal/yuzu_yuzuchan_moe/IQBfiyOSmOXEQ6BU4NFfZdxmATlmua1cd1zGUlW3txCwTy8?e=uwrb3h)
    - [openlist](https://share.yuzuchan.moe/d/downloads/Resource%203.1.5%20UPDATE.7z?sign=lpaSBMx8zCkfIYcyWWVVPu5ozDfs45_1-RMLVeAynH4=:0)
 4. 修复 `我要上分` 指令计算问题
 5. 修复合并别名的时，出现不存在的曲目ID
@@ -65,7 +71,6 @@
 
    ## 对于美术的声明，请勿将绘图设计署名进行删除
    - [Cloudreve私人云盘](https://cloud.yuzuchan.moe/f/34s7/Resource%20CN1.55.7z)
-   - [onedrive](https://yuzuai-my.sharepoint.com/:u:/g/personal/yuzu_yuzuchan_moe/IQBGKHie6MAaTZy3rME7Q-ruAVKgXDCKROqz5e25KtMeeVY?e=53eC6a)
    - [openlist](https://share.yuzuchan.moe/d/downloads/Resource%20CN1.55.7z?sign=4wMRn_9n6YZiEVV2vELKCEOj9zsgxScnmgtjsEL3C6g=:0)
 
 2. 配置可选项，请修改 `.env` 文件，并根据要求填写
